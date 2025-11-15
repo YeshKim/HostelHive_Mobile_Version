@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_purple">#667eea</color>
+    <color name="primary_dark_purple">#5568d3</color>
+    <color name="accent_purple">#7c3aed</color>
+    <color name="light_purple">#e0e7ff</color>
+
+    <!-- Input Colors -->
+    <color name="input_background">#f3f4f6</color>
+    <color name="input_border">#e5e7eb</color>
+    <color name="input_text">#1f2937</color>
+    <color name="input_hint">#9ca3af</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1f2937</color>
+    <color name="text_secondary">#6b7280</color>
+    <color name="text_light">#9ca3af</color>
+    <color name="text_white">#ffffff</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#16a34a</color>
+    <color name="success_light">#d1fae5</color>
+    <color name="error_red">#dc2626</color>
+    <color name="error_light">#fef2f2</color>
+
+    <!-- Background Colors -->
+    <color name="bg_light">#f8f9fa</color>
+    <color name="bg_white">#ffffff</color>
+    <color name="bg_gray">#f3f4f6</color>
+</resources>

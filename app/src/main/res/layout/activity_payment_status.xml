@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#f9f9f9">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Payment Status"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_purple"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Loading spinner -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:visibility="gone" />
+
+    <!-- Current status message -->
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Waiting for payment confirmation..."
+        android:textSize="18sp"
+        android:textColor="#333333"
+        android:layout_marginVertical="24dp" />
+
+    <!-- Check status button -->
+    <Button
+        android:id="@+id/checkStatusBtn"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Check Payment Status"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Retry button (shown only on failure) -->
+    <Button
+        android:id="@+id/retryPaymentBtn"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Retry Payment"
+        android:backgroundTint="#FF4444"
+        android:textColor="#FFFFFF"
+        android:visibility="gone"
+        android:layout_marginTop="12dp" />
+
+    <!-- SUCCESS CARD – appears only after payment succeeds -->
+    <LinearLayout
+        android:id="@+id/detailsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:elevation="8dp"
+        android:padding="24dp"
+        android:layout_marginTop="40dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Booking Confirmed!"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#1A73E8" />
+
+        <TextView
+            android:id="@+id/hostelNameTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hostel Name"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:id="@+id/roomNumberTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Room 12"
+            android:textSize="17sp"
+            android:textColor="#555555"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/checkInInstructionsTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Check-in instructions will appear here..."
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:layout_marginTop="20dp"
+            android:lineSpacingExtra="4dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

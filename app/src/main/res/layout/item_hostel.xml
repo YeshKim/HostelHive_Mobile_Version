@@ -1,0 +1,121 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:padding="16dp"
+    android:layout_marginBottom="12dp"
+    android:elevation="2dp">
+    <!-- Hostel Image -->
+    <ImageView
+        android:id="@+id/hostelImage"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:scaleType="centerCrop"
+        android:visibility="gone"
+        android:contentDescription="Hostel Image"
+        android:layout_marginBottom="12dp"
+        android:background="@color/input_background" />
+    <!-- Header: Name & Verification Badge -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/hostelName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Hostel Name"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1f2937" />
+
+        <TextView
+            android:id="@+id/verificationBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✓ Verified"
+            android:textSize="12sp"
+            android:textColor="#16a34a"
+            android:background="#d1fae5"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp" />
+    </LinearLayout>
+
+    <!-- Location -->
+    <TextView
+        android:id="@+id/hostelLocation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Location"
+        android:textSize="14sp"
+        android:textColor="#6b7280"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Price -->
+    <TextView
+        android:id="@+id/hostelPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="KSH 10,000/month"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#4f46e5"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/hostelDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Description"
+        android:textSize="13sp"
+        android:textColor="#6b7280"
+        android:layout_marginBottom="8dp"
+        android:maxLines="2"
+        android:ellipsize="end" />
+
+    <!-- Amenities -->
+    <TextView
+        android:id="@+id/hostelAmenities"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Amenities"
+        android:textSize="12sp"
+        android:textColor="#6b7280"
+        android:layout_marginBottom="8dp"
+        android:maxLines="2"
+        android:ellipsize="end" />
+
+    <!-- Room Type -->
+    <TextView
+        android:id="@+id/hostelRoomType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Room Type: Mixed"
+        android:textSize="12sp"
+        android:textColor="#6b7280"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Contact -->
+    <TextView
+        android:id="@+id/hostelContact"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Contact: +254..."
+        android:textSize="12sp"
+        android:textColor="#4f46e5"
+        android:layout_marginBottom="12dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#e5e7eb" />
+
+</LinearLayout>
